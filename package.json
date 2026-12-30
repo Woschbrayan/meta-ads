@@ -1,0 +1,15 @@
+{
+  "name": "wosch-software-ads",
+  "version": "1.0.0",
+  "description": "Wosch Software ADS - Meta Ads reporting and management dashboard",
+  "type": "module",
+  "main": "server.js",
+  "engines": { "node": ">=20.12" },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
